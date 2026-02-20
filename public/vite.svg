@@ -1,0 +1,31 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="96" fill="#0B0F1A"/>
+
+  <!-- Outer subtle border -->
+  <rect x="8" y="8" width="496" height="496" rx="88"
+        stroke="#1E293B"
+        stroke-width="4"
+        fill="none"/>
+
+  <!-- Geometric A -->
+  <path d="M170 380 L256 150 L342 380"
+        stroke="white"
+        stroke-width="26"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        fill="none"/>
+
+  <!-- Crossbar -->
+  <line x1="210" y1="285" x2="302" y2="285"
+        stroke="#3B82F6"
+        stroke-width="22"
+        stroke-linecap="round"/>
+
+  <!-- Web3 Nodes -->
+  <circle cx="256" cy="150" r="8" fill="#3B82F6"/>
+  <circle cx="170" cy="380" r="8" fill="#06B6D4"/>
+  <circle cx="342" cy="380" r="8" fill="#3B82F6"/>
+
+</svg>

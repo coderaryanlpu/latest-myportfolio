@@ -1,0 +1,58 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #000000;
+  --text: #ffffff;
+  --muted: #b3b3b3;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+h1 {
+  font-size: clamp(60px, 8vw, 120px);
+  font-weight: 700;
+  letter-spacing: -4px;
+  line-height: 1.1;
+}
+
+h2 {
+  font-size: clamp(30px, 4vw, 60px);
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 20px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+section {
+  min-height: 100vh;
+  /* Changed from height to min-height to prevent overlap */
+  display: flex;
+  align-items: center;
+  padding: 120px 10%;
+  /* Increased padding for separation */
+  position: relative;
+  z-index: 10;
+}
+
+.content {
+  max-width: 700px;
+}
